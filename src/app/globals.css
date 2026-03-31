@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #0f172a; /* Custom Slate 900 */
+    color: #f8fafc; /* Slate 50 */
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-slate-800/70 backdrop-blur-xl border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)] rounded-2xl;
+  }
+  
+  .glass-card {
+    @apply bg-slate-800/80 backdrop-blur-md border border-white/10 rounded-xl p-6 transition-all duration-200;
+  }
+  
+  .glass-card:hover {
+    @apply -translate-y-[2px] shadow-[0_8px_30px_rgba(0,0,0,0.2)];
+  }
+  
+  .btn {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-medium transition-all duration-200 cursor-pointer;
+  }
+  
+  .btn-primary {
+    @apply bg-blue-500 text-white shadow-[0_4px_14px_0_rgba(59,130,246,0.39)];
+  }
+  
+  .btn-primary:hover {
+    @apply bg-blue-600 shadow-[0_6px_20px_rgba(59,130,246,0.23)] -translate-y-[1px];
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent text-slate-50 border border-white/10;
+  }
+  
+  .btn-secondary:hover {
+    @apply bg-white/5;
+  }
+  
+  .form-label {
+    @apply block mb-2 text-sm font-medium text-white/80;
+  }
+  
+  .form-input {
+    @apply w-full px-4 py-3 bg-slate-900/60 border border-white/10 rounded-lg text-slate-50 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 transition-all;
+  }
+  
+  .data-table {
+    @apply w-full border-collapse text-left;
+  }
+  
+  .data-table th {
+    @apply p-4 font-semibold text-sm text-white/60 border-b border-white/10;
+  }
+  
+  .data-table td {
+    @apply p-4 text-[0.95rem] border-b border-white/5;
+  }
+  
+  .data-table tr:hover td {
+    @apply bg-white/5;
+  }
+}
